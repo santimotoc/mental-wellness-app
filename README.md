@@ -86,6 +86,10 @@ MIT
 - GitHub: [@diasflx](https://github.com/diasflx)
 - Email: s2jafaro@uwaterloo.ca
 
+**Santi Motoc**
+- GitHub: [@santimotoc](https://github.com/santimotoc)
+- Email: smotoc@uwaterloo.ca
+
 ---
 
 *Built with Next.js and deployed on Vercel*
