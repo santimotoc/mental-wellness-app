@@ -37,7 +37,7 @@ A web application that connects people experiencing similar health symptoms and 
 ### Installation
 ```bash
 # Clone the repository
-git clone https://github.com/diasflx/mental_wellness_app.git
+git clone https://github.com/diasflx/symptm.git
 
 # Navigate to project directory
 cd mental_wellness_app
